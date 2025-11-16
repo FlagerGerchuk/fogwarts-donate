@@ -1,0 +1,350 @@
+/* =============== GLOBAL THEME VARIABLES =============== */
+:root {
+    --bg: #05070b;
+    --bg-alt: #0b0f18;
+    --card: #111726;
+    --accent: #35c46b;
+    --accent-dark: #2ca35a;
+    --text: #f5f7ff;
+    --muted: #9aa3c2;
+
+    --radius-lg: 18px;
+    --radius-md: 12px;
+
+    --border: rgba(255, 255, 255, 0.08);
+    --shadow: 0 22px 45px rgba(0, 0, 0, 0.6);
+
+    /* Rank Colors */
+    --lite: #ffd656;
+    --warrior: #ff8af7;
+    --elite: #6bff9b;
+    --titan: #6be0ff;
+    --master: #8dff63;
+    --legend: #ff9dfc;
+    --overlord: #6bd0ff;
+    --phoenix: #ffb74d;
+}
+
+/* =============== RESET =============== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    background: radial-gradient(circle at top, #151b2e 0, #05070b 45%, #000 100%);
+    color: var(--text);
+    font-family: "Inter", system-ui, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* =============== NAVBAR =============== */
+.navbar {
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(14px);
+    background: rgba(5, 7, 11, 0.75);
+    border-bottom: 1px solid var(--border);
+    z-index: 50;
+}
+
+.container {
+    width: min(1100px, 100%);
+    margin: auto;
+    padding: 0 16px;
+}
+
+.nav-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+}
+
+.nav-links {
+    display: flex;
+    gap: 18px;
+}
+
+.nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.nav-links a:hover {
+    color: #fff;
+}
+
+/* =============== HERO =============== */
+.hero {
+    padding: 50px 0;
+}
+
+.hero-inner {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+.hero-text h1 span {
+    color: var(--accent);
+}
+
+.hero-actions {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 12px 20px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    border: none;
+    transition: 0.2s;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+    color: #000;
+    font-weight: 600;
+    box-shadow: 0 0 15px rgba(53, 196, 107, 0.4);
+}
+
+.btn-primary:hover {
+    box-shadow: 0 0 25px rgba(53, 196, 107, 0.55);
+}
+
+.btn-ghost {
+    background: rgba(255,255,255,0.07);
+    color: var(--muted);
+}
+
+.server-info {
+    margin-top: 15px;
+    padding: 8px 12px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 999px;
+    display: inline-flex;
+    gap: 6px;
+}
+
+/* =============== HERO CARD =============== */
+.hero-card-inner {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 18px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+}
+
+.top-donors li {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 26px 1fr auto;
+    padding: 6px;
+    margin-bottom: 6px;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.04);
+}
+
+.place { color: var(--accent); }
+.sum { color: var(--lite); }
+
+/* =============== DONATE RANKS =============== */
+.cards-grid {
+    margin-top: 20px;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+.card {
+    background: var(--card);
+    padding: 18px;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    transition: 0.2s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+}
+
+.price {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    color: var(--accent);
+    font-weight: bold;
+}
+
+/* Rank title colors */
+.rank-lite h3 { color: var(--lite); }
+.rank-warrior h3 { color: var(--warrior); }
+.rank-elite h3 { color: var(--elite); }
+.rank-titan h3 { color: var(--titan); }
+.rank-master h3 { color: var(--master); }
+.rank-legend h3 { color: var(--legend); }
+.rank-overlord h3 { color: var(--overlord); }
+.rank-phoenix h3 { color: var(--phoenix); }
+
+/* DONATE COINS BOX */
+.dc-box {
+    background: var(--card);
+    padding: 32px;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-soft);
+    text-align: center;
+    margin-top: 25px;
+    transition: 0.25s ease;
+}
+
+.dc-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 22px 50px rgba(0, 0, 0, 0.8);
+}
+
+.dc-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.dc-icon {
+    font-size: 1.6rem;
+}
+
+.dc-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.dc-rate {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin: 10px 0 20px;
+}
+
+.dc-grn {
+    color: #7aff91;
+}
+
+.dc-equal {
+    color: var(--muted);
+    margin: 0 8px;
+}
+
+.dc-coins {
+    color: #47ff7a;
+}
+
+.dc-note {
+    font-size: 1.1rem;
+    color: var(--muted);
+    margin-top: 10px;
+    letter-spacing: 0.5px;
+}
+
+
+
+/* INPUT + BUTTON WRAPPER */
+.dc-calculator {
+    margin-top: 10px;
+}
+
+.dc-calculator h4 {
+    margin-bottom: 10px;
+    font-size: 1.15rem;
+}
+
+/* INPUT */
+.dc-calculator input {
+    width: 240px;
+    padding: 12px 14px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    background: rgba(255,255,255,0.08);
+    color: var(--text);
+    font-size: 1rem;
+    margin-right: 8px;
+}
+
+/* BUTTON */
+.dc-calculator button {
+    padding: 12px 20px;
+    background: var(--accent);
+    color: #000;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: 0.2s ease;
+}
+
+.dc-calculator button:hover {
+    background: var(--accent-dark);
+    transform: scale(1.03);
+}
+
+/* RESULT */
+#dcResult {
+    margin-top: 18px;
+    font-size: 1.35rem;
+    color: var(--lite);
+    font-weight: 700;
+}
+
+
+/* =============== HOW TO =============== */
+.steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.step {
+    background: rgba(0,0,0,0.25);
+    padding: 16px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+}
+
+/* =============== FAQ =============== */
+.faq details {
+    background: rgba(0,0,0,0.25);
+    border: 1px solid var(--border);
+    padding: 12px;
+    border-radius: var(--radius-md);
+    margin-bottom: 8px;
+}
+
+/* =============== FOOTER =============== */
+.footer {
+    padding: 15px 0;
+    text-align: center;
+    background: #05070b;
+    color: var(--muted);
+}
+
+.donate-warning {
+    margin-top: 10px;
+    margin-bottom: 12px;
+    background: rgba(255, 180, 0, 0.12);
+    border: 1px solid rgba(255, 180, 0, 0.4);
+    padding: 10px 14px;
+    border-radius: 10px;
+    color: #ffcc66;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-align: center;
+}
